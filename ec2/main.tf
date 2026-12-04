@@ -75,13 +75,14 @@ resource "aws_instance" "this" {
     http_tokens = "required"
   }
 
-  tags = {
+    tags = {
     Name = var.instance_name
   }
+}
 
   variable "instance_name" {
   description = "Name of the EC2 instance."
   type        = string
 }
-}
+
 
